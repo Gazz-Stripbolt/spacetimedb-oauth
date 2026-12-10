@@ -10,7 +10,7 @@ on the side. Available for **Rust**, **C#** and **TypeScript (as a submodule)**,
 client works with all three.
 
 [![CI](https://github.com/Gazz-Stripbolt/spacetimedb-oauth/actions/workflows/ci.yml/badge.svg)](https://github.com/Gazz-Stripbolt/spacetimedb-oauth/actions/workflows/ci.yml)
-![Spacetime 2.17](https://img.shields.io/badge/Spacetime-2.17-e8730c)
+![Spacetime 2.18](https://img.shields.io/badge/Spacetime-2.18-e8730c)
 ![TypeScript submodule](https://img.shields.io/badge/TypeScript-submodule-3178c6)
 [![npm](https://img.shields.io/npm/v/@pogly/spacetimedb-oauth?label=npm%20%40pogly%2Fspacetimedb-oauth&color=cb3837)](https://www.npmjs.com/package/@pogly/spacetimedb-oauth)
 ![Rust](https://img.shields.io/badge/Rust-drop--in-b7410e)
@@ -158,7 +158,7 @@ and `eager_refresh` (`false` refreshes only when a token is used).
 ## Good to know
 
 - **Needs a 2.14 or newer host.** Modules built with the 2.14+ libraries export a changed HTTP handler ABI, and older
-  hosts reject them ([release notes](https://github.com/clockworklabs/SpacetimeDB/releases/tag/v2.14.0)). Tested on 2.17.
+  hosts reject them ([release notes](https://github.com/clockworklabs/SpacetimeDB/releases/tag/v2.14.0)). Tested on 2.18.
 - **Procedures return `Result<String, String>`** (`{ ok } | { err }` on the client). `oauth_complete` returns the
   linked login; read the details from `oauth_my_accounts`.
 - **One account per provider per identity, and one identity per external account.** Re-linking replaces the old
