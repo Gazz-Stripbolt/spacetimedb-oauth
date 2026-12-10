@@ -4,6 +4,11 @@ All notable changes to `@pogly/spacetimedb-oauth` are listed here. It follows [s
 
 ## Unreleased
 
+## 0.1.4 (2026-12-10)
+
+- Works with SpacetimeDB 2.15, 2.16 and 2.17: the `spacetimedb` peer range is now `>=2.13.0 <2.18.0`. No code changes.
+- Demos, CI and docs moved to SpacetimeDB 2.17. The C# demo's `.csproj` uses the .NET 10 layout from 2.15 (WASM settings only when building for `wasi-wasm`).
+
 ## 0.1.3 (2026-10-30)
 
 - Works with SpacetimeDB 2.14: the `spacetimedb` peer range is now `2.13.* || 2.14.*`, and 2.13 is the minimum because the `Result` typing below relies on its fix. A module built with the 2.14 library needs a 2.14 or newer host.
