@@ -5,7 +5,7 @@
 //! two env vars, and register the callback route:
 //!
 //! ```toml
-//! spacetimedb = { version = "2.14.*", features = ["unstable"] }
+//! spacetimedb = { version = "2.17.*", features = ["unstable"] }
 //! http = "1"
 //! serde_json = "1"
 //! sha2 = "0.10"

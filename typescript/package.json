@@ -1,6 +1,6 @@
 {
   "name": "@pogly/spacetimedb-oauth",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "OAuth account linking and a token vault for SpacetimeDB, as a submodule: authorization code + PKCE, private tokens, scheduled refresh. Same schema and clients as oauth.rs / OAuth.cs.",
   "license": "MIT",
   "type": "module",
@@ -47,10 +47,10 @@
     "@noble/hashes": "^1.8.0"
   },
   "peerDependencies": {
-    "spacetimedb": "2.13.* || 2.14.*"
+    "spacetimedb": ">=2.13.0 <2.18.0"
   },
   "devDependencies": {
-    "spacetimedb": "2.14.*",
+    "spacetimedb": "2.17.*",
     "typescript": "^5.9.0"
   },
   "publishConfig": {
